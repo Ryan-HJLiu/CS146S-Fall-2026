@@ -1,0 +1,59 @@
+342327ca7c0b1fe4e4ebbe04fecf9c1624eff113eaddb3067eba8bb3859fddad  Week 01/reading Dive into Claude Code.pdf
+5a357281c7583d1dfb3a58a67d7acf5b1c93de27ca1371a095fca2cee88c0428  Week 01/Tue 9_22_ Slides.pdf
+a70a9bece7952abb6b466eb16ece51ae1716d177d0a1a85c5e017de85ebce2b4  Week 01/Tue 9_22_ Completed code.py
+e5df163bf7c2afdf04cd65f52c63f638dbaad519f0c58d311a3f13bba4f2f4dd  Week 01/Thu 9_24_ Slides.pdf
+475732ed26dfb9c714f65db5bf37fd25547a0a050c91950302c457bb63f74121  Week 01/Thu 9_24_ Slides.pptx
+c41bdd46c2c1b9b64b6dd499e01857e81b25afafee782d90cd135bbd6a01472c  Week 01/Thu 9_24_ Prompts folder.html
+d049a948fb439d945386d0976caf9751e6f80c31481b154324aac51e949227dd  Week 01/Thu 9_24_ Prompts compaction_prompt.md
+e2149272d8327187fee4bad7bd42e09240618d3c927ad6ab2fd7645987d5cc57  Week 01/Thu 9_24_ Prompts config_files.md
+6ca0d083783fadecb947f3fb4ab53ae1f989279f5efa97aa0ff0fccbd0fe81fe  Week 01/Thu 9_24_ Prompts plan_mode.md
+06345b59fea92714ec5f72ebef4468da717d003c4344628620c9181cbd1affc2  Week 01/Thu 9_24_ Prompts subagent_prompt.md
+ebc6b9a3e6645ffc88981ef24ac006aaf11e4b0e90d26a2056950411800390fb  Week 01/Thu 9_24_ Prompts system_prompt.md
+4e008a72846d463d5a3375d8ff9daff803159d2a772925c983a315e61e8cd976  Week 01/Thu 9_24_ Prompts tool_list.md
+c19a165345967e2668c0273345e2eac2b42cc9386eede015ce6a0c36c5f5549b  Week 01/Thu 9_24_ Transcript.txt
+c8cd5eb61a8869027b54c56708d1af4a109e9bf063658c6ff189d6747fc2b249  Week 02/reading The Context Tax_ When to Compact.html
+a84420f2314f24124c10d457345f9fc70ee2c8a009322d34ec54f623be0716a3  Week 02/reading OpenSpec.html
+75032ef73f7605e1f923831a677d22daae963fd0bc6b26a89d805a62016a4af5  Week 02/reading Superpowers.zip
+97ce5daad59779e15c1edea0f5415f423860ea766c74008c6946e5dc93116f5a  Week 02/reading Enterprise MCP (Cloudflare).html
+5816e87acb38cc073855e998ca6de3d8c77febc92c456c25ead1e2a3dec4872f  Week 02/Tue 9_29_ Slides.pdf
+4c14ffbbd6eb69e58fa757e53ac501ffdba6add01d920a6ed95315c8eec749b4  Week 02/Tue 9_29_ Slides.pptx
+c7ad161830111a6c599abb60634e88406d0a506ccf323ca480f1c4e601ce1704  Week 02/Tue 9_29_ Transcript.txt
+9d8f2c36022819b43fae36e7bcfe37b379020f5c038e355e8587abeaf5204b0f  Week 02/Thu 10_1_ Slides.pdf
+e7653756b0f0d993e0359cdd29dc69ed9586eb91a808c9d98e90719b77684705  Week 02/Thu 10_1_ Slides.pptx
+f4985712872c3330c1be90743ce4c5338ee9daa152a3c5684fd87b82e805b153  Week 02/Thu 10_1_ Skills folder.html
+a71941cc8b935c76b3fad8a6afff003cd4547e9603d7f1c4aa39c24eb0840b0c  Week 02/Thu 10_1_ Skills explore SKILL.md
+8e055b3a9abf7382f9238dc2137ae23d21769d0341dcbb29eac17416ba3a83ef  Week 02/Thu 10_1_ Skills implement SKILL.md
+6ab4066249e1d413d02a95f77069b6b4a9f9cebc35d8d73a47d468e6ae16e3f0  Week 02/Thu 10_1_ Skills make-proposals SKILL.md
+406b50b9273a9bd6d25fd672cf43439bab9340ec99e6ae3554247a9cfa04ac3a  Week 02/Thu 10_1_ Skills plan design_doc_template.md
+845ac37aa50e847b0918bd73382e2b6dc650ada9897b9a9fe277851ac175f293  Week 02/Thu 10_1_ Skills plan SKILL.md
+e0fe7c515b353ae4430b2a75821b64612205deadd7d630722a45d3db6db24179  Week 02/Thu 10_1_ Skills research-codebase SKILL.md
+db0d91661a669e940667f2f0ce9dbc6a05ab01b69c90431643d4b8d588d4a7a6  Week 02/Thu 10_1_ Skills review SKILL.md
+2d9e7eda8f8e8659d34ad4ae38cbbf19373517468fd8550b76f014e0cba3cd03  Week 02/Thu 10_1_ Transcript.txt
+76196dc050a4dfeea2f93d9c40f646dd2c518a4e21f23adc159bd626fbf4035f  Week 03/reading Matt Pocock's Skills.zip
+ea8c2faebedee6a2b0e13ed6852e2fbc45b7517aaa8d3415ac33330188a6998c  Week 03/reading browse.sh.html
+69e0d6e8500ca27a309da34521308e92b0129f4c3558c9d4f5da4f61f89ccfd2  Week 03/Tue 10_6_ Slides.pdf
+b5afc451334460ada23fda864f8b9c18786bbc9644a50237145363aa3f71e7ad  Week 03/Tue 10_6_ Slides.pptx
+771903583dde540ea25756574f33b299a46a54f29e1a439cf28111249b40cfd9  Week 03/Guest Guest_ Lee Robinson (Model Behavior @ SpaceX).html
+31c94bf8cfb0458092abdf0929e7c63772b95f651637baa3487b28b6e07cede2  Week 03/Thu 10_8_ Slides.pdf
+bdae749b0dffaa1ad7f5dc815765fcc60477a4907065a87f52add73efcbdb4fb  Week 04/reading I Still Prefer MCP Over Skills.html
+15b58253761ccbe4ba4672028e9fa84552abc79de5423b19bb627f0064e7d227  Week 04/reading AGENTS.md (Factory Docs).html
+c6058511864ca9761755cd0f6fabb5c785b72d471f114e7888b3588aec519e8a  Week 04/reading Steering Claude Code_ Skills, Hooks, Rules, Subagents, and More.html
+a4d6cf65177b9a8eef729f145ce13a0e37a121856de728bcc29aa7448422831c  Week 04/reading Writing a Good CLAUDE.md.html
+f1bb30bbbdfa91bc1b4b2fc564bf7315de707b13463ce3740a7d15fc294b428f  Week 04/Tue 10_13_ Slides.pdf
+324eaf0509436f2607e570f54129446a4c8e7b2237f7fd3ab6e045aa76c59175  Week 04/Tue 10_13_ Slides.pptx
+bfe90d4dbb7be1e6b1b936d8d92e12fb16cb0f1564859b0aab258d15c6cf3de6  Week 04/Guest Guest_ Boris Cherny (Creator of Claude Code @ Anthropic).html
+a6285d9bb030f51349baf3d3b5e4c238578a81512e4c6d5277039fb491e24f39  Week 05/Tue 10_20_ Slides.pdf
+c52f01bc2ae381b2bfcf547ee6e1fcd0163f5a8b2f17b8b5eaaa6f7ad15c87e3  Week 05/Tue 10_20_ Slides.pptx
+dfad21fa272bbaa896c88e093014842fc4eca95716120044010eefc9948289e5  Week 05/Thu 10_22_ Slides.pdf
+deebba4467c8ac7c1bc4f1c52b62d6385e3a2fd31fb767b91917be0de70cb4ae  Week 06/reading Coordinating Specialist Review Agents at Scale.html
+6f2efbf90c5fa0f2a458a0d2628b74a6e06cd0663546234248c1114201a76791  Week 06/reading Beyond the Diff_ Context, Testing, and Model Selection.html
+5311e9ce8156cb0a992ceeffde796f31942c183341a5a7acd1020eb7cfb9848e  Week 06/Tue 10_27_ Slides.pdf
+4d30b5e3c4d505f2f17cec4094ab13ce0784f9d99786126ffb58eb10c9f0e8e7  Week 06/Tue 10_27_ Slides.pptx
+a37a1a64a8c072fbdfffc6acc105a003f92545bac81eebfb212dcc6986754aa2  Week 06/Guest Guest_ Silas Alberti (Chief Research Officer @ Cognition).html
+b5f88017baeed388a6c8d61776e58af04edd60d6c11980623acc44af28c05c0b  Week 08/reading Spotify_ From Migration Scripts to Agent Fleets.html
+46f1f7081230dc4f44927c658eeea4e9bebb82c914920a2c8637e677f90690e9  Week 08/reading Stripe_ From Slack Message to Review-Ready PR.html
+46dd26b92651cf1b3f65f1e97dcba4a33c560a59a0ca83d5a2439bad1db7007c  Week 08/reading Ramp_ Giving Agents the Tools to Prove Their Work.html
+54f55e8f1a8e10ddc953e681553d877267562c9b6104ed067f424b2bad615044  Week 08/Tue 11_10_ Slides.pdf
+d10c6dbd559ee5dca2d7ce100f210e7b7d48182f10119316dd8152e2be08df30  Week 08/Tue 11_10_ Slides.pptx
+0d8e615fb3ff63462873b5e2ac6492372e1f28653582ed329228a1d53fad6974  Week 09/Guest Guest_ Elad Gil (Investor @ Gil Capital).html
+f41ea354b63ae2394223c9851d43ba1e1f88ce06ee684beb77a0ecc89aa619b1  Week 09/Guest Guest_ Amjad Masad (CEO @ Replit).html

@@ -1,0 +1,750 @@
+[
+  {
+    "week": 1,
+    "folder": "Week 01",
+    "category": "reading",
+    "title": "Building a Coding Agent",
+    "url": "https://youtube.com/watch?v=s7ZzkdvCMDY",
+    "status": "仅链接",
+    "note": "视频/动态社交页面，未提供直接下载文件"
+  },
+  {
+    "week": 1,
+    "folder": "Week 01",
+    "category": "reading",
+    "title": "Lessons from Building Claude Code",
+    "url": "https://x.com/trq212/status/2027463795355095314?s=20",
+    "status": "仅链接",
+    "note": "视频/动态社交页面，未提供直接下载文件"
+  },
+  {
+    "week": 1,
+    "folder": "Week 01",
+    "category": "reading",
+    "title": "Dive into Claude Code",
+    "url": "https://arxiv.org/pdf/2604.14228",
+    "status": "已下载",
+    "note": "",
+    "files": [
+      "Week 01/reading Dive into Claude Code.pdf"
+    ]
+  },
+  {
+    "week": 1,
+    "folder": "Week 01",
+    "category": "Tue 9/22:",
+    "title": "Slides",
+    "url": "https://docs.google.com/presentation/d/1uztIhjHAG6O_9QOD1N_3wdhwhABml1fANXEN2dGwdbg/edit?usp=drive_link",
+    "gated": true,
+    "note": "PDF 已保存；PPTX 导出连接超时，原始链接已保留。",
+    "status": "已下载",
+    "files": [
+      "Week 01/Tue 9_22_ Slides.pdf"
+    ]
+  },
+  {
+    "week": 1,
+    "folder": "Week 01",
+    "category": "Tue 9/22:",
+    "title": "Completed code",
+    "url": "https://drive.google.com/file/d/1DxKa_autBOu9s8DvItodgUAwH_pBg7aR/view?usp=drive_link",
+    "gated": false,
+    "status": "已下载",
+    "note": "",
+    "files": [
+      "Week 01/Tue 9_22_ Completed code.py"
+    ],
+    "originalFilename": "coding_agent_from_scratch.py"
+  },
+  {
+    "week": 1,
+    "folder": "Week 01",
+    "category": "Thu 9/24:",
+    "title": "Slides",
+    "url": "https://docs.google.com/presentation/d/1RZu-p18Qybbgm8WVP2RH04ESc4Bn377B-T9j5-TBFdQ/edit?usp=drive_link",
+    "gated": true,
+    "note": "",
+    "status": "已下载",
+    "files": [
+      "Week 01/Thu 9_24_ Slides.pdf",
+      "Week 01/Thu 9_24_ Slides.pptx"
+    ]
+  },
+  {
+    "week": 1,
+    "folder": "Week 01",
+    "category": "Thu 9/24:",
+    "title": "Prompts",
+    "url": "https://drive.google.com/drive/folders/1c6_atVW0RrqEBWsNIscG2KNwCiuPxWQG?usp=drive_link",
+    "gated": false,
+    "status": "已下载",
+    "note": "公开文件夹 6 个文件，成功下载 6 个；子文件原始链接见资源清单.json",
+    "files": [
+      "Week 01/Thu 9_24_ Prompts folder.html",
+      "Week 01/Thu 9_24_ Prompts compaction_prompt.md",
+      "Week 01/Thu 9_24_ Prompts config_files.md",
+      "Week 01/Thu 9_24_ Prompts plan_mode.md",
+      "Week 01/Thu 9_24_ Prompts subagent_prompt.md",
+      "Week 01/Thu 9_24_ Prompts system_prompt.md",
+      "Week 01/Thu 9_24_ Prompts tool_list.md"
+    ],
+    "children": [
+      {
+        "id": "1RU5Gi9olltNQV-qs2_MEwzmYfRiY2_FC",
+        "url": "https://drive.google.com/file/d/1RU5Gi9olltNQV-qs2_MEwzmYfRiY2_FC/view",
+        "file": "Week 01/Thu 9_24_ Prompts compaction_prompt.md",
+        "status": "已下载"
+      },
+      {
+        "id": "1o_mswpLvqwOvIg1oafFi01xx2NU4WkM0",
+        "url": "https://drive.google.com/file/d/1o_mswpLvqwOvIg1oafFi01xx2NU4WkM0/view",
+        "file": "Week 01/Thu 9_24_ Prompts config_files.md",
+        "status": "已下载"
+      },
+      {
+        "id": "1ben7eiAjEre_6lNl_QrIVyJZF9X3hPKZ",
+        "url": "https://drive.google.com/file/d/1ben7eiAjEre_6lNl_QrIVyJZF9X3hPKZ/view",
+        "file": "Week 01/Thu 9_24_ Prompts plan_mode.md",
+        "status": "已下载"
+      },
+      {
+        "id": "17HypCtg5px_B_RwoqOWJ27OhoQGQKZdK",
+        "url": "https://drive.google.com/file/d/17HypCtg5px_B_RwoqOWJ27OhoQGQKZdK/view",
+        "file": "Week 01/Thu 9_24_ Prompts subagent_prompt.md",
+        "status": "已下载"
+      },
+      {
+        "id": "1iABC8ZEqDrazIBxOuZkQeDXjWWhyXuw9",
+        "url": "https://drive.google.com/file/d/1iABC8ZEqDrazIBxOuZkQeDXjWWhyXuw9/view",
+        "file": "Week 01/Thu 9_24_ Prompts system_prompt.md",
+        "status": "已下载"
+      },
+      {
+        "id": "1hWpX0oyNa_APSatFZH4-Re3MXpRNv8xb",
+        "url": "https://drive.google.com/file/d/1hWpX0oyNa_APSatFZH4-Re3MXpRNv8xb/view",
+        "file": "Week 01/Thu 9_24_ Prompts tool_list.md",
+        "status": "已下载"
+      }
+    ]
+  },
+  {
+    "week": 1,
+    "folder": "Week 01",
+    "category": "Thu 9/24:",
+    "title": "Transcript",
+    "url": "https://themodernsoftware.dev/materials/9-24-26-transcript.txt",
+    "gated": false,
+    "files": [
+      "Week 01/Thu 9_24_ Transcript.txt"
+    ],
+    "status": "已下载"
+  },
+  {
+    "week": 2,
+    "folder": "Week 02",
+    "category": "reading",
+    "title": "The Context Tax: When to Compact",
+    "url": "https://langwatch.ai/blog/context-tax-when-to-compact",
+    "files": [
+      "Week 02/reading The Context Tax_ When to Compact.html"
+    ],
+    "status": "已下载",
+    "note": "网页 HTML 快照；图片、脚本及互动功能可能仍需联网"
+  },
+  {
+    "week": 2,
+    "folder": "Week 02",
+    "category": "reading",
+    "title": "OpenSpec",
+    "url": "https://openspec.dev/",
+    "files": [
+      "Week 02/reading OpenSpec.html"
+    ],
+    "status": "已下载",
+    "note": "网页 HTML 快照；图片、脚本及互动功能可能仍需联网"
+  },
+  {
+    "week": 2,
+    "folder": "Week 02",
+    "category": "reading",
+    "title": "Superpowers",
+    "url": "https://github.com/obra/superpowers",
+    "files": [
+      "Week 02/reading Superpowers.zip"
+    ],
+    "status": "已下载",
+    "note": "完整仓库 ZIP 归档"
+  },
+  {
+    "week": 2,
+    "folder": "Week 02",
+    "category": "reading",
+    "title": "Enterprise MCP (Cloudflare)",
+    "url": "https://blog.cloudflare.com/enterprise-mcp",
+    "files": [
+      "Week 02/reading Enterprise MCP (Cloudflare).html"
+    ],
+    "status": "已下载",
+    "note": "网页 HTML 快照；图片、脚本及互动功能可能仍需联网"
+  },
+  {
+    "week": 2,
+    "folder": "Week 02",
+    "category": "Tue 9/29:",
+    "title": "Slides",
+    "url": "https://docs.google.com/presentation/d/17brqoQQZHF3K82WgYaV6urAV3Q7iIwyGUBYRvSuY8QY/edit?usp=sharing",
+    "gated": true,
+    "note": "",
+    "status": "已下载",
+    "files": [
+      "Week 02/Tue 9_29_ Slides.pdf",
+      "Week 02/Tue 9_29_ Slides.pptx"
+    ]
+  },
+  {
+    "week": 2,
+    "folder": "Week 02",
+    "category": "Tue 9/29:",
+    "title": "Transcript",
+    "url": "https://themodernsoftware.dev/materials/9-29-26-transcript.txt",
+    "gated": false,
+    "files": [
+      "Week 02/Tue 9_29_ Transcript.txt"
+    ],
+    "status": "已下载"
+  },
+  {
+    "week": 2,
+    "folder": "Week 02",
+    "category": "Thu 10/1:",
+    "title": "Slides",
+    "url": "https://docs.google.com/presentation/d/1q2cB1a7P4XsR0UJqE0RmtZFeggNOLdPaSnOpbBVewHA/edit?usp=sharing",
+    "gated": true,
+    "note": "",
+    "status": "已下载",
+    "files": [
+      "Week 02/Thu 10_1_ Slides.pdf",
+      "Week 02/Thu 10_1_ Slides.pptx"
+    ]
+  },
+  {
+    "week": 2,
+    "folder": "Week 02",
+    "category": "Thu 10/1:",
+    "title": "Skills",
+    "url": "https://drive.google.com/drive/folders/1aEHCXzZKkokuA4AYjD_2i6OrcM5iQosW?usp=drive_link",
+    "gated": false,
+    "status": "已下载",
+    "note": "已下载公开文件夹中 6 个子文件夹的全部 7 个文件；子文件链接见下方及资源清单.json。",
+    "files": [
+      "Week 02/Thu 10_1_ Skills folder.html",
+      "Week 02/Thu 10_1_ Skills explore SKILL.md",
+      "Week 02/Thu 10_1_ Skills implement SKILL.md",
+      "Week 02/Thu 10_1_ Skills make-proposals SKILL.md",
+      "Week 02/Thu 10_1_ Skills plan design_doc_template.md",
+      "Week 02/Thu 10_1_ Skills plan SKILL.md",
+      "Week 02/Thu 10_1_ Skills research-codebase SKILL.md",
+      "Week 02/Thu 10_1_ Skills review SKILL.md"
+    ],
+    "children": [
+      {
+        "id": "1wwep50YulmTmnhhxpxcl-HvnPJMc7CkO",
+        "url": "https://drive.google.com/drive/folders/1wwep50YulmTmnhhxpxcl-HvnPJMc7CkO",
+        "name": "explore",
+        "status": "已下载"
+      },
+      {
+        "id": "1UPI_mlJeviZf7-n6Ls4B4XyrDhyJ04m1",
+        "url": "https://drive.google.com/file/d/1UPI_mlJeviZf7-n6Ls4B4XyrDhyJ04m1/view",
+        "file": "Week 02/Thu 10_1_ Skills explore SKILL.md",
+        "status": "已下载"
+      },
+      {
+        "id": "1b_nz3dANSwxvn-3NjHgC3wqZvQfQ4bvo",
+        "url": "https://drive.google.com/drive/folders/1b_nz3dANSwxvn-3NjHgC3wqZvQfQ4bvo",
+        "name": "implement",
+        "status": "已下载"
+      },
+      {
+        "id": "1Xq8Iv341zoMSukZ2KUBpnU-h9F5aJXDX",
+        "url": "https://drive.google.com/file/d/1Xq8Iv341zoMSukZ2KUBpnU-h9F5aJXDX/view",
+        "file": "Week 02/Thu 10_1_ Skills implement SKILL.md",
+        "status": "已下载"
+      },
+      {
+        "id": "1DnACRdDDpwTkxnm6J4qVvNnJHWfNHm4-",
+        "url": "https://drive.google.com/drive/folders/1DnACRdDDpwTkxnm6J4qVvNnJHWfNHm4-",
+        "name": "make-proposals",
+        "status": "已下载"
+      },
+      {
+        "id": "1mq6O-GCC0h_r396KnEBjBgWLGcrRI46A",
+        "url": "https://drive.google.com/file/d/1mq6O-GCC0h_r396KnEBjBgWLGcrRI46A/view",
+        "file": "Week 02/Thu 10_1_ Skills make-proposals SKILL.md",
+        "status": "已下载"
+      },
+      {
+        "id": "1vXWzpGo5uniHQ6KwNBmiq58op5qt2O7K",
+        "url": "https://drive.google.com/drive/folders/1vXWzpGo5uniHQ6KwNBmiq58op5qt2O7K",
+        "name": "plan",
+        "status": "已下载"
+      },
+      {
+        "id": "1KBWZRPeLzfbQVmV858l0USprg9E5Z-DJ",
+        "url": "https://drive.google.com/file/d/1KBWZRPeLzfbQVmV858l0USprg9E5Z-DJ/view",
+        "file": "Week 02/Thu 10_1_ Skills plan design_doc_template.md",
+        "status": "已下载"
+      },
+      {
+        "id": "1TkGTCb0VJtD2kIg51IqVU5o0uSdXUmYw",
+        "url": "https://drive.google.com/file/d/1TkGTCb0VJtD2kIg51IqVU5o0uSdXUmYw/view",
+        "file": "Week 02/Thu 10_1_ Skills plan SKILL.md",
+        "status": "已下载"
+      },
+      {
+        "id": "14P47zALcmQoXToKZhWCGKxTqTglW8UX4",
+        "url": "https://drive.google.com/drive/folders/14P47zALcmQoXToKZhWCGKxTqTglW8UX4",
+        "name": "research-codebase",
+        "status": "已下载"
+      },
+      {
+        "id": "16VyQt6ncVzqdHe1S0LvbIusPFFAfg959",
+        "url": "https://drive.google.com/file/d/16VyQt6ncVzqdHe1S0LvbIusPFFAfg959/view",
+        "file": "Week 02/Thu 10_1_ Skills research-codebase SKILL.md",
+        "status": "已下载"
+      },
+      {
+        "id": "1N6dCpyPOyco2F0mVBuX9iOL5pkWW13TX",
+        "url": "https://drive.google.com/drive/folders/1N6dCpyPOyco2F0mVBuX9iOL5pkWW13TX",
+        "name": "review",
+        "status": "已下载"
+      },
+      {
+        "id": "1E-7WCWVm7_c2d3FoJsL_vrLQcHs0X5IA",
+        "url": "https://drive.google.com/file/d/1E-7WCWVm7_c2d3FoJsL_vrLQcHs0X5IA/view",
+        "file": "Week 02/Thu 10_1_ Skills review SKILL.md",
+        "status": "已下载"
+      }
+    ]
+  },
+  {
+    "week": 2,
+    "folder": "Week 02",
+    "category": "Thu 10/1:",
+    "title": "Transcript",
+    "url": "https://themodernsoftware.dev/materials/10-1-26-transcript.txt",
+    "gated": false,
+    "files": [
+      "Week 02/Thu 10_1_ Transcript.txt"
+    ],
+    "status": "已下载"
+  },
+  {
+    "week": 3,
+    "folder": "Week 03",
+    "category": "reading",
+    "title": "pstack",
+    "url": "https://github.com/cursor/plugins/tree/main/pstack",
+    "status": "仅链接",
+    "note": "仓库归档下载多次连接超时；后续 GitHub API 查询返回 403 rate limit exceeded。已保留原始链接。"
+  },
+  {
+    "week": 3,
+    "folder": "Week 03",
+    "category": "reading",
+    "title": "Matt Pocock's Skills",
+    "url": "https://github.com/mattpocock/skills",
+    "files": [
+      "Week 03/reading Matt Pocock's Skills.zip"
+    ],
+    "status": "已下载",
+    "note": "完整仓库 ZIP 归档"
+  },
+  {
+    "week": 3,
+    "folder": "Week 03",
+    "category": "reading",
+    "title": "browse.sh",
+    "url": "https://browse.sh/",
+    "files": [
+      "Week 03/reading browse.sh.html"
+    ],
+    "status": "已下载",
+    "note": "网页 HTML 快照；图片、脚本及互动功能可能仍需联网"
+  },
+  {
+    "week": 3,
+    "folder": "Week 03",
+    "category": "Tue 10/6:",
+    "title": "Slides",
+    "url": "https://docs.google.com/presentation/d/15bPu5c-i8D8McTh6l7SpUPk2n9M_Y-CdDQLfyzL8RD8/edit?usp=sharing",
+    "gated": true,
+    "note": "",
+    "status": "已下载",
+    "files": [
+      "Week 03/Tue 10_6_ Slides.pdf",
+      "Week 03/Tue 10_6_ Slides.pptx"
+    ]
+  },
+  {
+    "week": 3,
+    "folder": "Week 03",
+    "category": "Guest",
+    "title": "Guest: Lee Robinson (Model Behavior @ SpaceX)",
+    "url": "https://leerob.com",
+    "files": [
+      "Week 03/Guest Guest_ Lee Robinson (Model Behavior @ SpaceX).html"
+    ],
+    "status": "已下载",
+    "note": "网页 HTML 快照；图片、脚本及互动功能可能仍需联网"
+  },
+  {
+    "week": 3,
+    "folder": "Week 03",
+    "category": "Thu 10/8:",
+    "title": "Slides",
+    "url": "https://drive.google.com/file/d/1b8WiBk_lcB3ue-jZMLijSUMLj6SDiF6Z/view?usp=drive_link",
+    "gated": true,
+    "status": "已下载",
+    "note": "",
+    "files": [
+      "Week 03/Thu 10_8_ Slides.pdf"
+    ],
+    "originalFilename": "Lee_Stanford_Talk.pdf"
+  },
+  {
+    "week": 4,
+    "folder": "Week 04",
+    "category": "reading",
+    "title": "I Still Prefer MCP Over Skills",
+    "url": "https://david.coffee/i-still-prefer-mcp-over-skills",
+    "files": [
+      "Week 04/reading I Still Prefer MCP Over Skills.html"
+    ],
+    "status": "已下载",
+    "note": "网页 HTML 快照；图片、脚本及互动功能可能仍需联网"
+  },
+  {
+    "week": 4,
+    "folder": "Week 04",
+    "category": "reading",
+    "title": "AGENTS.md (Factory Docs)",
+    "url": "https://docs.factory.com/harness/agents-md",
+    "files": [
+      "Week 04/reading AGENTS.md (Factory Docs).html"
+    ],
+    "status": "已下载",
+    "note": "网页 HTML 快照；图片、脚本及互动功能可能仍需联网"
+  },
+  {
+    "week": 4,
+    "folder": "Week 04",
+    "category": "reading",
+    "title": "Steering Claude Code: Skills, Hooks, Rules, Subagents, and More",
+    "url": "https://claude.com/resources/articles/steering-claude-code-skills-hooks-rules-subagents-and-more",
+    "files": [
+      "Week 04/reading Steering Claude Code_ Skills, Hooks, Rules, Subagents, and More.html"
+    ],
+    "status": "已下载",
+    "note": "网页 HTML 快照；图片、脚本及互动功能可能仍需联网"
+  },
+  {
+    "week": 4,
+    "folder": "Week 04",
+    "category": "reading",
+    "title": "Writing a Good CLAUDE.md",
+    "url": "https://hlyr.dev/blog/writing-a-good-claude-md",
+    "files": [
+      "Week 04/reading Writing a Good CLAUDE.md.html"
+    ],
+    "status": "已下载",
+    "note": "网页 HTML 快照；图片、脚本及互动功能可能仍需联网"
+  },
+  {
+    "week": 4,
+    "folder": "Week 04",
+    "category": "Tue 10/13:",
+    "title": "Slides",
+    "url": "https://docs.google.com/presentation/d/152VaUifBKH4T6hxd6fCKKM9kJTSAuBmkF8zSYwuTYAo/edit?usp=sharing",
+    "gated": true,
+    "note": "",
+    "status": "已下载",
+    "files": [
+      "Week 04/Tue 10_13_ Slides.pdf",
+      "Week 04/Tue 10_13_ Slides.pptx"
+    ]
+  },
+  {
+    "week": 4,
+    "folder": "Week 04",
+    "category": "Guest",
+    "title": "Guest: Boris Cherny (Creator of Claude Code @ Anthropic)",
+    "url": "https://borischerny.com",
+    "files": [
+      "Week 04/Guest Guest_ Boris Cherny (Creator of Claude Code @ Anthropic).html"
+    ],
+    "status": "已下载",
+    "note": "网页 HTML 快照；图片、脚本及互动功能可能仍需联网"
+  },
+  {
+    "week": 5,
+    "folder": "Week 05",
+    "category": "reading",
+    "title": "Making Codebases Agent Ready",
+    "url": "https://www.youtube.com/watch?v=ShuJ_CN6zr4",
+    "status": "仅链接",
+    "note": "视频/动态社交页面，未提供直接下载文件"
+  },
+  {
+    "week": 5,
+    "folder": "Week 05",
+    "category": "reading",
+    "title": "Making Ergonomic Repositories",
+    "url": "https://x.com/trybasis/status/2056881705269580023",
+    "status": "仅链接",
+    "note": "视频/动态社交页面，未提供直接下载文件"
+  },
+  {
+    "week": 5,
+    "folder": "Week 05",
+    "category": "Tue 10/20:",
+    "title": "Slides",
+    "url": "https://docs.google.com/presentation/d/1yCxocmUrGIN7IrC42WB6NW08PtYYFLe1ombDj3Ay6_8/edit?usp=drive_link",
+    "gated": true,
+    "note": "",
+    "status": "已下载",
+    "files": [
+      "Week 05/Tue 10_20_ Slides.pdf",
+      "Week 05/Tue 10_20_ Slides.pptx"
+    ]
+  },
+  {
+    "week": 5,
+    "folder": "Week 05",
+    "category": "Guest",
+    "title": "Guest: Eno Reyes (CTO @ Factory)",
+    "url": "https://www.linkedin.com/in/enoreyes",
+    "status": "仅链接",
+    "note": "视频/动态社交页面，未提供直接下载文件"
+  },
+  {
+    "week": 5,
+    "folder": "Week 05",
+    "category": "Thu 10/22:",
+    "title": "Slides",
+    "url": "https://drive.google.com/file/d/1Nbi1QEdiLXFBFAu1lRKkTkd85QRGpWOx/view?usp=drive_link",
+    "gated": true,
+    "status": "已下载",
+    "note": "",
+    "files": [
+      "Week 05/Thu 10_22_ Slides.pdf"
+    ],
+    "originalFilename": "stanford-agent-readiness.pdf"
+  },
+  {
+    "week": 6,
+    "folder": "Week 06",
+    "category": "reading",
+    "title": "Layered Code Review and Risk-Based Human Oversight",
+    "url": "https://x.com/addyosmani/status/2114604912520921136",
+    "status": "仅链接",
+    "note": "视频/动态社交页面，未提供直接下载文件"
+  },
+  {
+    "week": 6,
+    "folder": "Week 06",
+    "category": "reading",
+    "title": "Coordinating Specialist Review Agents at Scale",
+    "url": "https://blog.cloudflare.com/ai-code-review",
+    "files": [
+      "Week 06/reading Coordinating Specialist Review Agents at Scale.html"
+    ],
+    "status": "已下载",
+    "note": "网页 HTML 快照；图片、脚本及互动功能可能仍需联网"
+  },
+  {
+    "week": 6,
+    "folder": "Week 06",
+    "category": "reading",
+    "title": "Beyond the Diff: Context, Testing, and Model Selection",
+    "url": "https://greptile.com/blog/how-to-build-a-code-review-agent",
+    "files": [
+      "Week 06/reading Beyond the Diff_ Context, Testing, and Model Selection.html"
+    ],
+    "status": "已下载",
+    "note": "网页 HTML 快照；图片、脚本及互动功能可能仍需联网"
+  },
+  {
+    "week": 6,
+    "folder": "Week 06",
+    "category": "Tue 10/27:",
+    "title": "Slides",
+    "url": "https://docs.google.com/presentation/d/1u8WYtFj0O9yc4H4JX9D4URYKhDzvrAGKLzn38DXSrak/edit?usp=drive_link",
+    "gated": true,
+    "note": "",
+    "status": "已下载",
+    "files": [
+      "Week 06/Tue 10_27_ Slides.pdf",
+      "Week 06/Tue 10_27_ Slides.pptx"
+    ]
+  },
+  {
+    "week": 6,
+    "folder": "Week 06",
+    "category": "Guest",
+    "title": "Guest: Silas Alberti (Chief Research Officer @ Cognition)",
+    "url": "https://sil.as",
+    "files": [
+      "Week 06/Guest Guest_ Silas Alberti (Chief Research Officer @ Cognition).html"
+    ],
+    "status": "已下载",
+    "note": "网页 HTML 快照；图片、脚本及互动功能可能仍需联网"
+  },
+  {
+    "week": 7,
+    "folder": "Week 07",
+    "category": "Guest",
+    "title": "Guest: Isaac Evans (CEO @ Semgrep)",
+    "url": "https://www.linkedin.com/in/isaacevans",
+    "status": "仅链接",
+    "note": "视频/动态社交页面，未提供直接下载文件"
+  },
+  {
+    "week": 8,
+    "folder": "Week 08",
+    "category": "reading",
+    "title": "Spotify: From Migration Scripts to Agent Fleets",
+    "url": "https://engineering.atspotify.com/2025/11/spotifys-background-coding-agent-part-1",
+    "files": [
+      "Week 08/reading Spotify_ From Migration Scripts to Agent Fleets.html"
+    ],
+    "status": "已下载",
+    "note": "网页 HTML 快照；图片、脚本及互动功能可能仍需联网"
+  },
+  {
+    "week": 8,
+    "folder": "Week 08",
+    "category": "reading",
+    "title": "Stripe: From Slack Message to Review-Ready PR",
+    "url": "https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents",
+    "files": [
+      "Week 08/reading Stripe_ From Slack Message to Review-Ready PR.html"
+    ],
+    "status": "已下载",
+    "note": "网页 HTML 快照；图片、脚本及互动功能可能仍需联网"
+  },
+  {
+    "week": 8,
+    "folder": "Week 08",
+    "category": "reading",
+    "title": "Ramp: Giving Agents the Tools to Prove Their Work",
+    "url": "https://builders.ramp.com/post/why-we-built-our-background-agent",
+    "files": [
+      "Week 08/reading Ramp_ Giving Agents the Tools to Prove Their Work.html"
+    ],
+    "status": "已下载",
+    "note": "网页 HTML 快照；图片、脚本及互动功能可能仍需联网"
+  },
+  {
+    "week": 8,
+    "folder": "Week 08",
+    "category": "reading",
+    "title": "LangChain: Inside an Open-Source Software Factory",
+    "url": "https://github.com/langchain-ai/open-swe",
+    "status": "仅链接",
+    "note": "仓库归档下载多次连接超时；后续 GitHub API 查询返回 403 rate limit exceeded。已保留原始链接。"
+  },
+  {
+    "week": 8,
+    "folder": "Week 08",
+    "category": "Tue 11/10:",
+    "title": "Slides",
+    "url": "https://docs.google.com/presentation/d/1R8Pr3RNAFQiw8mHKbXopOhxi_h9zuEeUKrJkxCZ5Fio/edit?usp=sharing",
+    "gated": true,
+    "note": "",
+    "status": "已下载",
+    "files": [
+      "Week 08/Tue 11_10_ Slides.pdf",
+      "Week 08/Tue 11_10_ Slides.pptx"
+    ]
+  },
+  {
+    "week": 8,
+    "folder": "Week 08",
+    "category": "Guest",
+    "title": "Guest: Rajesh Bhatia (Senior Director @ Cloudflare)",
+    "url": "https://www.linkedin.com/in/rajeshbh",
+    "status": "仅链接",
+    "note": "视频/动态社交页面，未提供直接下载文件"
+  },
+  {
+    "week": 9,
+    "folder": "Week 09",
+    "category": "reading",
+    "title": "From Issue to Pull Request: A Warp Factory Example",
+    "url": "https://github.com/warpdotdev/warp-factory-examples/tree/main/examples/02-sdlc-issue-to-pr",
+    "status": "已下载",
+    "files": [
+      "Week 09/reading From Issue to Pull Request_ A Warp Factory Example.zip"
+    ],
+    "note": "完整仓库 ZIP，包含 examples/02-sdlc-issue-to-pr。"
+  },
+  {
+    "week": 9,
+    "folder": "Week 09",
+    "category": "reading",
+    "title": "The Software Factory",
+    "url": "https://software-factory.dev/",
+    "status": "已下载",
+    "files": [
+      "Week 09/reading The Software Factory.html"
+    ],
+    "note": "网页 HTML 快照，部分内容可能仍需联网。"
+  },
+  {
+    "week": 9,
+    "folder": "Week 09",
+    "category": "reading",
+    "title": "OpenInspect",
+    "url": "https://openinspect.dev/",
+    "status": "已下载",
+    "files": [
+      "Week 09/reading OpenInspect.html"
+    ],
+    "note": "网页 HTML 快照，部分内容可能仍需联网。"
+  },
+  {
+    "week": 9,
+    "folder": "Week 09",
+    "category": "reading",
+    "title": "WarpBench: Evaluating Coding Agents",
+    "url": "https://warp.dev/factories/benchmarks/warpbench",
+    "status": "已下载",
+    "files": [
+      "Week 09/reading WarpBench_ Evaluating Coding Agents.html"
+    ],
+    "note": "网页 HTML 快照，部分内容可能仍需联网。"
+  },
+  {
+    "week": 9,
+    "folder": "Week 09",
+    "category": "Tue 11/17:",
+    "title": "Slides",
+    "url": "https://docs.google.com/presentation/d/1hxlLspHQ2WOs2tZmCN3gdDi7dfbbRorxzPr65HyyE6Y/edit?usp=sharing",
+    "gated": true,
+    "status": "已下载",
+    "files": [
+      "Week 09/Tue 11_17_ Slides.pdf",
+      "Week 09/Tue 11_17_ Slides.pptx"
+    ]
+  },
+  {
+    "week": 9,
+    "folder": "Week 09",
+    "category": "Guest",
+    "title": "Guest: Michele Catasta (President @ Replit)",
+    "url": "https://www.linkedin.com/in/michelecatasta",
+    "status": "仅链接",
+    "note": "LinkedIn 嘉宾主页，保留原始链接。"
+  }
+]

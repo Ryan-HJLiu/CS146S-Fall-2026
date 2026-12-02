@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-02",
+  "weeks": 10,
+  "resources": 58,
+  "checkedShortcuts": 58,
+  "downloadedFiles": 69,
+  "changedWeeks": [
+    8,
+    10
+  ],
+  "addedResources": 6,
+  "addedFiles": [
+    "Week 08/Thu 11_12_ Slides.html",
+    "Week 10/reading SlopCodeBench_ Measuring Code Quality Over Time.html",
+    "Week 10/reading Does AI Spending Translate to Faster Shipping_.html",
+    "Week 10/Tue 12_1_ Slides.pdf",
+    "Week 10/Tue 12_1_ Slides.pptx",
+    "Week 08/Thu 11_12_ Slides.pdf"
+  ],
+  "addedLinkOnlyResources": [
+    "Uber Engineering: Managing AI Coding Costs",
+    "Steps of AI Adoption"
+  ],
+  "retiredResources": [],
+  "errors": []
+}

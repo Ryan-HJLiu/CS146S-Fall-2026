@@ -1,0 +1,34 @@
+{
+  "date": "2026-11-18",
+  "weeks": 10,
+  "resources": 52,
+  "checkedShortcuts": 52,
+  "downloadedFiles": 63,
+  "changedWeeks": [
+    9,
+    10
+  ],
+  "addedResources": 6,
+  "addedFiles": [
+    "Week 09/reading From Issue to Pull Request_ A Warp Factory Example.zip",
+    "Week 09/reading The Software Factory.html",
+    "Week 09/reading OpenInspect.html",
+    "Week 09/reading WarpBench_ Evaluating Coding Agents.html",
+    "Week 09/Tue 11_17_ Slides.pdf",
+    "Week 09/Tue 11_17_ Slides.pptx"
+  ],
+  "addedLinkOnlyResources": [
+    "Guest: Michele Catasta (President @ Replit)"
+  ],
+  "retiredResources": [
+    {
+      "title": "Guest: Elad Gil (Investor @ Gil Capital)",
+      "url": "https://eladgil.com"
+    },
+    {
+      "title": "Guest: Amjad Masad (CEO @ Replit)",
+      "url": "https://amasad.me"
+    }
+  ],
+  "errors": []
+}
